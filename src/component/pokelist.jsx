@@ -51,7 +51,7 @@ export function Pokelist({handlesetmessage,handlechangeroute,handleselectpokemon
                 const [entry] = entries;
                 //para que no se active si esta cargando el elemento
                 if (entry.isIntersecting) {  
-                    console.log('aumenta 20')
+                    //console.log('aumenta 20')
                     setScrollvalue(prev=>prev+20)
                   
                 }

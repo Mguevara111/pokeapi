@@ -20,7 +20,7 @@
     flex-direction: column;
     text-align: justify;
     letter-spacing: 0.1rem;
-    animation: intros 20s ease-in;
+    animation: intros 12s ease-in;
 }
 @keyframes intros {
         0%{
@@ -46,12 +46,12 @@
 }
 .maininner__btn{
     width: 180px;
-    height: 50px;
+    height: 70px;
     border-radius: 2rem;
-    background-color: var(--poke-red);
+    background-color: var(--poke-gold);
+    border: thick solid white;
     color: white;
     cursor: pointer;
-    border: none;
     font-weight: 700;
     font-size: 1.2rem;
 }

@@ -15,27 +15,24 @@ export function Main({handlechangeroute}){
             {!seebtn?<div className="maininner" onAnimationEnd={handleseebtn}>
                 {/* <h2>Pokemon</h2> */}
                 <p>
-                    Pokémon (short for "Pocket Monsters") are 
-                    fictional creatures that live in a world 
-                    shared with humans. They come in all shapes
-                     and sizes—some look like animals, 
-                    others like plants, or even inanimate objects.
+                    "Since time immemorial, 
+                    creatures of incredible power have shared our world. 
+                    From the highest peaks to the deepest oceans, 
+                    they command the very elements of nature. 
+                    Hidden in the tall grass, 
+                    they await those destined for greatness. 
+                    A new era dawning, 
+                    and the path of a Master begins here. 
+                    Do you have the courage to uncover the secrets of the ancient power?"
                 </p>
                 <p>
-                   The main idea is that people, known as Trainers, 
-                   catch these creatures using special devices called Poké Balls.
-                   Trainers bond with their Pokémon, help them grow stronger, 
-                   and sometimes participate in friendly battles. 
-                   Many Pokémon can also "evolve," which means they 
-                   transform into bigger, 
-                   more powerful versions of themselves.
-                </p>
-                <p>
-                    It started as a video game in the 90s, 
-                    but today it’s a massive world that 
-                    includes cards, movies, and TV shows, 
-                    all centered around the theme of 
-                    friendship and adventure.
+                    "One world. Infinite legends. 
+                    The Pokémon are the soul of our planet, 
+                    living symbols of elemental might. 
+                    Master their abilities, earn their loyalty, 
+                    and they shall grant you the power to change the world. 
+                    Prepare your spirit, 
+                    Trainer—your quest for glory has finally begun."
                 </p>
                 
             </div>:

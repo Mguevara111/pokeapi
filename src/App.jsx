@@ -16,7 +16,7 @@ const initialmessage={
 
 
 function App() {
- const [router,setRouter]=useState('menu'); //cambiar esto por main al final solo salto por la animacion
+ const [router,setRouter]=useState('main'); //cambiar esto por main al final solo salto por la animacion
   const [message,setMessage]=useState(initialmessage);    //mensaje de aviso
   const [pokemonpassed,setPokemonpassed]=useState('');    //pokemon pasado de list a buscar para dibujarlo
 
@@ -39,7 +39,7 @@ useEffect(()=>{
  }
 
  const handlesetmessage=(messa)=>{
-  console.log('messa',messa)
+  //console.log('messa',messa)
   setMessage(messa)
  }
 

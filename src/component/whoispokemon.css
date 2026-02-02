@@ -130,7 +130,6 @@
 .whoispokemon__answercont > input{
     width: 220px;
     height: 40px;
-    color: var(--poke-gold);
     font-size: 1.2rem;
     border: thick solid var(--poke-gold);
 }
